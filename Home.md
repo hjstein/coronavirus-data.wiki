@@ -2,7 +2,7 @@
 
 See the following pages for analysis of NYC's covid data
 
-## [Current.ipynb](Current.ipynb)
+## [Current.ipynb](https://github.com/hjstein/coronavirus-data/blob/master/Notebooks/Current.ipynb)
 
 Latest snapshot of recent history - cases/day, hospitalizations/day &
 deaths/day, with comparison to first wave.
