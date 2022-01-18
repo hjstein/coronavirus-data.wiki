@@ -34,4 +34,4 @@ Compare impact of handling data by incident date vs reporting date.
 
 ## [Docs](https://github.com/hjstein/coronavirus-data/blob/master/Docs)
 
-Some of the above blog posts as LaTeX documents.
+Some of the above blog posts as LaTeX documents, including a presentation given on the subject.
