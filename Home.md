@@ -17,7 +17,7 @@ General data analysis, including:
  - 7 day rolling average of above
  - Historical analysis of reports
 
-## [Waves.ipynb](https://github.com/hjstein/coronavirus-data/blob/master/Notebooks/Waves.ipynb)
+## [Rates.ipynb](https://github.com/hjstein/coronavirus-data/blob/master/Notebooks/Rates.ipynb)
 
 Analyzing rate of hospitalizations per infection and deaths per infection.
 
